@@ -7,7 +7,7 @@
 </a><br/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000" />
-<img src="https://img.shields.io/badge/BASE-RIYADH%2C%20KSA-FFD700?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/BASE-GLOBAL-FFD700?style=for-the-badge&labelColor=000000" />
 <img src="https://komarev.com/ghpvc/?username=ahm3nix&label=PROFILE%20VIEWS&color=ff8c00&style=for-the-badge" />
 
 </div>
@@ -21,7 +21,7 @@
   role      : Infrastructure & Security Manager
   mode      : Penetration Tester // Red Team mindset
   training  : OSCP (PEN-200) — in progress
-  location  : Riyadh, Saudi Arabia
+  location  : Global
   motto     : Trust no packet. Verify every byte.
 ```
 
@@ -72,3 +72,4 @@
 **🐺 TRUST NO PACKET • VERIFY EVERY BYTE 🐺**
 
 </div>
+G
