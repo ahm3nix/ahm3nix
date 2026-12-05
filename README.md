@@ -58,10 +58,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahm3nix&show_icons=true&hide_border=true&bg_color=000000&title_color=FF8C00&icon_color=FFD700&text_color=E6E6E6&ring_color=FF8C00" />
-<img height="165" src="https://streak-stats.demolab.com?user=ahm3nix&hide_border=true&background=000000&ring=FF8C00&fire=FFD700&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=999999" />
+<img src="https://streak-stats.demolab.com?user=ahm3nix&hide_border=true&background=000000&ring=FF8C00&fire=FFD700&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=999999" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahm3nix&bg_color=000000&color=FF8C00&line=FFD700&point=FF0000&area=true&area_color=FF8C00&hide_border=true" width="95%" />
 
 </div>
 
