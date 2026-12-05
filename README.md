@@ -4,7 +4,7 @@
 
 <a href="https://github.com/ahm3nix">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3000&pause=800&color=FF8C00&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+AHM3NIX...;Infrastructure+%26+Security+Manager;Penetration+Tester+%7C+OSCP+in+Progress;Trust+No+Packet.+Verify+Every+Byte." alt="Typing banner" />
-</a>
+</a><br/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000" />
 <img src="https://img.shields.io/badge/BASE-RIYADH%2C%20KSA-FFD700?style=for-the-badge&labelColor=000000" />
