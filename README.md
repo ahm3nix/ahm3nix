@@ -1,4 +1,6 @@
-<img src="./banner.svg" width="100%" alt="AHM3NIX. Infrastructure and Security Manager, OSCP in progress. Trust no packet, verify every byte." />
+<img src="./banner.svg" width="100%" alt="AHM3NIX. OSCP in progress. Trust no packet, verify every byte." />
+
+<img src="./typing.svg" width="100%" alt="Penetration Tester, OSCP in Progress" />
 
 I run infrastructure and keep it secure. I'm also learning to attack it properly, because you defend a network better once you know how it gets broken into.
 
