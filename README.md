@@ -1,30 +1,36 @@
-<img src="./banner.svg" width="100%" alt="AHM3NIX. OSCP in progress. Trust no packet, verify every byte." />
+<picture>
+  <source media="(max-width: 767px)" srcset="./banner-mobile.svg" />
+  <img src="./banner.svg" width="100%" alt="AHM3NIX. Penetration Tester. Trust no packet, verify every byte." />
+</picture>
 
-<img src="./typing.svg" width="100%" alt="Penetration Tester, OSCP in Progress" />
+<p align="center"><img src="./typing.svg" width="460" alt="Penetration Tester. Trust No Packet. Verify Every Byte." /></p>
 
-I run infrastructure and keep it secure. I'm also learning to attack it properly, because you defend a network better once you know how it gets broken into.
+I run infrastructure and keep it secure. I also learn to attack it, because you defend a network better once you know how it gets broken into.
 
 ### What I work on
 
-<table>
-<tr><td>🛡️ <b>Defend</b></td><td>Hardening Linux servers and networks, Zero-Trust access</td></tr>
-<tr><td>🗡️ <b>Attack</b></td><td>Enumeration, exploitation, privilege escalation, Active Directory (PEN-200 labs)</td></tr>
-<tr><td>🔧 <b>Build</b></td><td>Offline security tools and self-hosted systems</td></tr>
-</table>
+🛡️ **Defend:** hardening Linux servers and networks, Zero-Trust access
+
+🗡️ **Attack:** enumeration, exploitation, privilege escalation, Active Directory
+
+🔧 **Build:** offline security tools and self-hosted systems
 
 ### Toolkit
 
-<table>
-<tr><td><b>Offensive</b></td><td><code>Kali Linux</code> <code>Nmap</code> <code>Burp Suite</code> <code>Metasploit</code> <code>Wireshark</code></td></tr>
-<tr><td><b>Infrastructure</b></td><td><code>Ubuntu</code> <code>Docker</code> <code>Cloudflare</code> <code>VirtualBox</code></td></tr>
-<tr><td><b>Scripting</b></td><td><code>Python</code> <code>Bash</code> <code>PowerShell</code></td></tr>
-</table>
+**Offensive**<br/>
+`Kali Linux` `Nmap` `Burp Suite` `Metasploit` `Wireshark`
+
+**Infrastructure**<br/>
+`Ubuntu` `Docker` `Cloudflare` `VirtualBox`
+
+**Scripting**<br/>
+`Python` `Bash` `PowerShell`
 
 ### Right now
 
 ```diff
-+ [ACTIVE]    OSCP / PEN-200
-+ [ACTIVE]    Hardening servers, networks and access
-+ [BUILDING]  Offline security tools
-- [BLOCKED]   Unverified packets
++ [ACTIVE] Server hardening
++ [BUILD]  Offline tools
++ [STUDY]  OSCP / PEN-200
+- [BLOCK]  Unverified packets
 ```
