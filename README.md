@@ -1,75 +1,28 @@
-<div align="center">
+<img src="./banner.svg" width="100%" alt="AHM3NIX. Infrastructure and Security Manager, OSCP in progress. Trust no packet, verify every byte." />
 
-<img src="./AHM3NIX_instagram_quote2_name_round.png" width="230" alt="AHM3NIX" />
+I run infrastructure and keep it secure. I'm also learning to attack it properly, because you defend a network better once you know how it gets broken into.
 
-<a href="https://github.com/ahm3nix">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3000&pause=800&color=FF8C00&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+AHM3NIX...;Infrastructure+%26+Security+Manager;Penetration+Tester+%7C+OSCP+in+Progress;Trust+No+Packet.+Verify+Every+Byte." alt="Typing banner" />
-</a><br/>
+### What I work on
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00ff41?style=for-the-badge&labelColor=000000" />
-<img src="https://img.shields.io/badge/BASE-GLOBAL-FFD700?style=for-the-badge&labelColor=000000" />
-<img src="https://komarev.com/ghpvc/?username=ahm3nix&label=PROFILE%20VIEWS&color=ff8c00&style=for-the-badge" />
+<table>
+<tr><td>🛡️ <b>Defend</b></td><td>Hardening Linux servers and networks, Zero-Trust access</td></tr>
+<tr><td>🗡️ <b>Attack</b></td><td>Enumeration, exploitation, privilege escalation, Active Directory (PEN-200 labs)</td></tr>
+<tr><td>🔧 <b>Build</b></td><td>Offline security tools and self-hosted systems</td></tr>
+</table>
 
-</div>
+### Toolkit
 
----
+<table>
+<tr><td><b>Offensive</b></td><td><code>Kali Linux</code> <code>Nmap</code> <code>Burp Suite</code> <code>Metasploit</code> <code>Wireshark</code></td></tr>
+<tr><td><b>Infrastructure</b></td><td><code>Ubuntu</code> <code>Docker</code> <code>Cloudflare</code> <code>VirtualBox</code></td></tr>
+<tr><td><b>Scripting</b></td><td><code>Python</code> <code>Bash</code> <code>PowerShell</code></td></tr>
+</table>
 
-```bash
-┌──(ahm3nix㉿kali)-[~]
-└─$ whoami --verbose
-
-  role      : Infrastructure & Security Manager
-  mode      : Penetration Tester // Red Team mindset
-  training  : OSCP (PEN-200) — in progress
-  location  : Global
-  motto     : Trust no packet. Verify every byte.
-```
-
-## ⚡ Arsenal
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=FF8C00" />
-<img src="https://img.shields.io/badge/Ubuntu-000000?style=for-the-badge&logo=ubuntu&logoColor=FF8C00" />
-<img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge&logo=gnu&logoColor=FF8C00" />
-<img src="https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge&logo=burpsuite&logoColor=FF8C00" />
-<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=FF8C00" />
-<img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=FF8C00" />
-<br/>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFD700" />
-<img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=FFD700" />
-<img src="https://img.shields.io/badge/PowerShell-000000?style=for-the-badge&logo=powershell&logoColor=FFD700" />
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FFD700" />
-<img src="https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=FFD700" />
-<img src="https://img.shields.io/badge/VirtualBox-000000?style=for-the-badge&logo=virtualbox&logoColor=FFD700" />
-
-</div>
-
-## 🛰️ Mission Log
+### Right now
 
 ```diff
-+ [ACTIVE]   OSCP / PEN-200 — enumeration, exploitation, privilege escalation, AD attacks
-+ [ACTIVE]   Hardening infrastructure: Linux servers, networks, Zero-Trust access
-+ [BUILDING] Offline security tools & self-hosted systems
-- [BLOCKED]  Unverified packets
++ [ACTIVE]    OSCP / PEN-200
++ [ACTIVE]    Hardening servers, networks and access
++ [BUILDING]  Offline security tools
+- [BLOCKED]   Unverified packets
 ```
-
-## 📡 Telemetry
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ahm3nix&hide_border=true&background=000000&ring=FF8C00&fire=FFD700&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=E6E6E6&sideNums=E6E6E6&dates=999999" />
-
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=%5B+connection+secured+%5D+%E2%80%94+ahm3nix+signing+off..." />
-
-**🐺 TRUST NO PACKET • VERIFY EVERY BYTE 🐺**
-
-</div>
-G
