@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 56" role="img" aria-label="Penetration Tester, OSCP in Progress. Trust No Packet. Verify Every Byte.">
-<style>path{fill:#ff8c00}.l,.c{opacity:0;animation:l 12s linear infinite}.c{animation-name:c}@keyframes l{0%,33.2%{opacity:1}33.3%,100%{opacity:0}}@keyframes c{0%,40%{opacity:1}40.1%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){.l,.c{animation:none}.z,.z .c{opacity:1}}</style>
+<style>path{fill:#ff8c00}.l,.c{opacity:0;animation:l 12s linear infinite}.c{animation-name:c}@keyframes l{0%,33.2%{opacity:1}33.3%,100%{opacity:0}}@keyframes c{0%,40%{opacity:1}40.1%,100%{opacity:0}}</style>
 <g class="l" style="animation-delay:0s">
 <path class="c" style="animation-delay:0.00s" transform="translate(243.2 37)scale(.26)" d="M6 1V-14L32 -29L6 -44V-60L48 -35V-23Z"/>
 <path class="c" style="animation-delay:0.10s" transform="translate(263.8 37)scale(.26)" d="M4 0V-72H17V0Z"/>
